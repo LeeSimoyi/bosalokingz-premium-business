@@ -139,17 +139,21 @@ img { max-width: 100%; height: auto; display: block; }
    BUTTONS
 ═══════════════════════════════════════ */
 .btn-hero-primary {
-    display: inline-flex; align-items: center; gap: .45rem;
+    display: inline-flex; 
+    align-items: center; 
+    gap: .45rem;
     background: linear-gradient(135deg, var(--brand-purple-start), var(--brand-purple-end));
     border: none; color: #fff;
     padding: .82rem 1.6rem;
     border-radius: 999px;
     font-family: 'DM Sans', sans-serif;
-    font-size: .88rem; font-weight: 600;
+    font-size: .88rem; 
+    font-weight: 600;
     box-shadow: 0 8px 24px rgba(108,31,224,0.38);
     transition: var(--transition);
     cursor: pointer;
-    position: relative; overflow: hidden;
+    position: relative; 
+    overflow: hidden;
     white-space: nowrap;
 }
 .btn-hero-primary::before {
