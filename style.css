@@ -200,14 +200,17 @@ img { max-width: 100%; height: auto; display: block; }
 .btn-cta-white:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(0,0,0,0.3); }
 
 .btn-cta-outline {
-    display: inline-flex; align-items: center; gap: .45rem;
+    display: inline-flex; 
+    align-items: center; 
+    gap: .45rem;
     background: transparent;
     border: 2px solid rgba(255,255,255,0.7);
     color: #fff;
     padding: .82rem 1.6rem;
     border-radius: 999px;
     font-family: 'DM Sans', sans-serif;
-    font-size: .9rem; font-weight: 600;
+    font-size: .9rem; 
+    font-weight: 600;
     transition: var(--transition);
 }
 .btn-cta-outline:hover {
