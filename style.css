@@ -166,13 +166,16 @@ img { max-width: 100%; height: auto; display: block; }
 .btn-hero-primary:hover::before { background: rgba(255,255,255,0.08); }
 
 .btn-hero-ghost {
-    display: inline-flex; align-items: center; gap: .45rem;
+    display: inline-flex; 
+    align-items: center; 
+    gap: .45rem;
     background: #fff;
     border-radius: 999px;
     border: 1.5px solid var(--border-color);
     padding: .82rem 1.4rem;
     font-family: 'DM Sans', sans-serif;
-    font-size: .88rem; font-weight: 500;
+    font-size: .88rem; 
+    font-weight: 500;
     color: var(--text-main);
     transition: var(--transition);
     cursor: pointer;
